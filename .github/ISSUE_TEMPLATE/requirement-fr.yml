@@ -1,0 +1,41 @@
+name: Functional Requirement (FR)
+description: Khai báo yêu cầu chức năng và tiêu chí nghiệm thu
+title: "[FR-XXX] Tên yêu cầu"
+labels: ["type:fr", "prio:must"]
+body:
+  - type: input
+    id: req_id
+    attributes:
+      label: Mã yêu cầu (Requirement ID)
+      placeholder: FR-001
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: Phân hệ
+      options: ["TMS", "Food Go", "Website du lịch"]
+    validations:
+      required: true
+  - type: textarea
+    id: user_story
+    attributes:
+      label: User Story
+      placeholder: Là [vai trò], tôi muốn [hành động] để [lợi ích].
+    validations:
+      required: true
+  - type: textarea
+    id: ac
+    attributes:
+      label: Acceptance Criteria (Given / When / Then)
+      placeholder: |
+        - Given ...
+        - When ...
+        - Then ...
+    validations:
+      required: true
+  - type: input
+    id: jira_key
+    attributes:
+      label: Jira Key liên kết
+      placeholder: RM-1

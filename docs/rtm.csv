@@ -1,0 +1,7 @@
+Req_ID,Module,Title,Priority,Source,Jira_Key,GitHub_Issue,Test_Case,Status
+FR-001,TMS,Đăng nhập & phân quyền RBAC,Must,SRS v1.0,RM-1,#1,TC-TMS-01,To Do
+FR-002,TMS,Tạo lớp học & gán giảng viên,Must,SRS v1.0,RM-2,#2,TC-TMS-02,To Do
+FR-003,Food Go,Giỏ hàng & tính phí ship theo km,Must,SRS v1.0,RM-3,#3,TC-FG-01,To Do
+FR-004,Food Go,Theo dõi trạng thái đơn realtime,Should,SRS v1.0,RM-4,#4,TC-FG-02,To Do
+FR-005,Travel,Tìm tour theo ngày & giữ chỗ,Must,SRS v1.0,RM-5,#5,TC-TRV-01,To Do
+NFR-001,All,API p95 <= 500ms dưới 200 CCU,Must,SLA v1.0,RM-6,#6,TC-NFR-01,To Do

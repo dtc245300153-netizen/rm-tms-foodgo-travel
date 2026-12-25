@@ -1,0 +1,26 @@
+name: Non-Functional Requirement (NFR)
+description: Khai báo yêu cầu phi chức năng (hiệu năng, bảo mật, khả dụng)
+title: "[NFR-XXX] Tên yêu cầu"
+labels: ["type:nfr", "prio:must"]
+body:
+  - type: input
+    id: req_id
+    attributes:
+      label: Mã yêu cầu
+      placeholder: NFR-001
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Nhóm NFR
+      options: ["Performance", "Security", "Availability", "Usability", "Maintainability"]
+    validations:
+      required: true
+  - type: input
+    id: metric
+    attributes:
+      label: Ngưỡng đo kiểm (SLA/SLO)
+      placeholder: p95 <= 500ms, uptime >= 99.9%
+    validations:
+      required: true
